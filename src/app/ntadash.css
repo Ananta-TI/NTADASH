@@ -1,0 +1,62 @@
+/* NTADASH: full-screen desktop layout.
+   The template draws the app inside a floating, rounded "frame" with a gap
+   around it. Here the app fills the whole window: the sidebar runs flush along
+   the left edge at full height and the content uses the remaining width. */
+
+@media (width>=761px) {
+  :root {
+    --app-pad: 0px;
+  }
+  .app {
+    padding: 0;
+  }
+  .frame,
+  .frame.is-mini {
+    max-width: none;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0 28px 0 0;
+    gap: 0 28px;
+    border-radius: 0;
+    box-shadow: none;
+    background: var(--frame);
+  }
+  .side {
+    top: 0;
+    height: 100dvh;
+    min-height: 0;
+  }
+  .side__body {
+    border-radius: 0;
+    background: var(--card);
+    box-shadow: inset -1px 0 0 var(--line);
+    padding: 18px 14px 14px;
+  }
+  .main {
+    padding-top: 10px;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 25;
+    padding: 8px 0;
+    background: var(--frame);
+    box-shadow: 0 1px 0 var(--line);
+  }
+}
+
+/* Narrow desktops and tablets keep a slimmer gutter. */
+@media (761px<=width<=1100px) {
+  .frame,
+  .frame.is-mini {
+    padding-right: 16px;
+    gap: 0 16px;
+  }
+}
+
+/* High-contrast mode: keep a visible edge between sidebar and content. */
+@media (forced-colors: active) {
+  .side__body {
+    border-right: 1px solid canvastext;
+  }
+}
