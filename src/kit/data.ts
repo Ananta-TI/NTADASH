@@ -15,7 +15,7 @@ export const STUDIO = {
   vat: "01.234.567.8-216.000",
   founded: at(-2300),
 };
-export const LOGIN = { email: "rizky@ntadash.co.id", password: "ntadash-demo" };
+export const LOGIN = { email: "Ananta@ntadash.co.id", password: "ntadash-demo" };
 export const SHIFTS: Shift[] = [
   { id: "early", name: "Pagi", start: 480, end: 990 },
   { id: "core", name: "Reguler", start: 540, end: 1050 },

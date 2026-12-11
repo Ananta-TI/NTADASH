@@ -6,7 +6,7 @@ const photo = (id: string) => `/photos/${id}.jpg`;
 export const PEOPLE_SEED: PersonSeed[] = [
   {
     id: `me`,
-    name: `Rizky Pratama`,
+    name: `Ananta Pratama`,
     role: `Kepala operasional`,
     team: `Operasional`,
     photo: photo(`me`),
@@ -347,8 +347,8 @@ export const CLIENT_SEED: Client[] = [
   {
     id: `c-fernhill`,
     name: `NTADASH (internal)`,
-    contact: `Rizky Pratama`,
-    email: `rizky@ntadash.co.id`,
+    contact: `Ananta Pratama`,
+    email: `Ananta@ntadash.co.id`,
     rate: 0,
     city: `Pekanbaru`,
     since: at(-2300),

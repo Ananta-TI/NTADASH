@@ -315,7 +315,7 @@ function Holidays() {
                   {h.name}
                   {h.half && <span className="tag">Setengah hari</span>}
                 </b>
-                <small>{new Date(h.t).toLocaleDateString("id-ID", { weekday: "long", year: "numeric" })}</small>
+                <small>{new Date(h.t).toLocaleDateString("id-ID", { weekday: "long" })}, {new Date(h.t).getFullYear()}</small>
               </span>
               <span className="lvhol__in">{inDays(h.t) === 0 ? "Hari ini" : inDays(h.t) === 1 ? "Besok" : `${inDays(h.t)} hari lagi`}</span>
             </li>
